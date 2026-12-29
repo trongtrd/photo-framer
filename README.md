@@ -23,7 +23,7 @@ Your AI app needs support for **installed skills, image file access and Python e
 
 ### Get started
 
-1. Download this repository and install the complete [`skills/photo-framer/`](skills/photo-framer/) folder using your app's supported skill installation method. Keep all files in that folder together.
+1. Download this repository and install the complete [`skills/photo-framer/`](skills/photo-framer/) folder using your app's supported skill installation method. Keep all files in that folder together. On claude.ai, open **Customize > Plugins > Add > Add marketplace**, enter `trongtrd/photo-framer`, select **Sync**, then add the `photo-framer` plugin.
 2. Open a chat where Photo Framer is available and attach your JPEG or PNG photos.
 3. Ask for help choosing a style:
 
@@ -48,7 +48,7 @@ Use JPEG or 8-bit PNG. Frames are added outside the photo; previews and sharing 
 
 Ứng dụng AI cần hỗ trợ **cài skill, đọc file ảnh và chạy Python**. Photo Framer xử lý ảnh bằng Python, không dùng AI vẽ lại và không cần API key.
 
-1. Tải mã nguồn của dự án này và cài toàn bộ thư mục [`skills/photo-framer/`](skills/photo-framer/) theo cách cài skill mà ứng dụng hỗ trợ. Giữ đầy đủ các file đi kèm.
+1. Tải mã nguồn của dự án này và cài toàn bộ thư mục [`skills/photo-framer/`](skills/photo-framer/) theo cách cài skill mà ứng dụng hỗ trợ. Giữ đầy đủ các file đi kèm. Trên claude.ai, mở **Customize > Plugins > Add > Add marketplace**, nhập `trongtrd/photo-framer`, chọn **Sync** rồi thêm plugin `photo-framer`.
 2. Mở cuộc trò chuyện có thể dùng Photo Framer, rồi đính kèm ảnh JPEG hoặc PNG.
 3. Gửi yêu cầu để được hỗ trợ chọn phong cách:
 

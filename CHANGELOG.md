@@ -2,6 +2,10 @@
 
 Versions follow the rendering specification in `skills/photo-framer/references/presets.md`. The renderer reports its version with `python skills/photo-framer/scripts/frame_photo.py --version`. Three-digit choice codes are a frozen contract: no release changes the meaning of an existing code.
 
+## Unreleased
+
+- Add a Claude plugin marketplace manifest and installation steps, so the skill can be installed from this repository on claude.ai. The plugin contains only `skills/photo-framer/`. Renderer outputs are unchanged.
+
 ## v0.13.0 (2026-11-11): landscape H and a complete README gallery
 
 The GitHub release for v0.13.0 also publishes v0.12.0, which had no separate release.
