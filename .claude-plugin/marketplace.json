@@ -1,0 +1,15 @@
+{
+  "name": "trongtrd-photo-framer",
+  "description": "Photo Framer skill by trongtrd",
+  "owner": {
+    "name": "trongtrd"
+  },
+  "plugins": [
+    {
+      "name": "photo-framer",
+      "source": "./skills/photo-framer",
+      "description": "Add frames, floating shadows, EXIF spec cards and fixed-ratio canvases to JPEG and PNG photos with Python",
+      "skills": ["./"]
+    }
+  ]
+}
